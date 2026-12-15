@@ -5,7 +5,7 @@ A lightweight Symfony bundle that exposes the existing Video.js 4.7.2 assets use
 ## Requirements
 
 - PHP `^8.5`
-- Symfony FrameworkBundle `^7.4`
+- Symfony HttpKernel `^7.4.24`
 
 ## Installation
 
@@ -92,7 +92,7 @@ CI runs PHP 8.5 against both the current stable and lowest supported dependency 
 ### PHP 8.5 / Symfony 7.4
 
 - Raised the runtime requirement to PHP 8.5.
-- Targets Symfony FrameworkBundle 7.4.
+- Requires only HttpKernel from Symfony. The host application provides `assets:install`.
 - Replaced legacy Composer PSR-0/`target-dir` metadata with PSR-4 autoloading.
 - Uses PHPUnit 12.5 and GitHub Actions CI.
 - Tests the complete supported JavaScript, CSS and font asset contract.
